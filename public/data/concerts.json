@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T21:00:26.403Z",
+  "generatedAt": "2026-12-04T10:40:29.069Z",
   "concerts": [
     {
       "artistName": "クイーンズ・オブ・ザ・ストーン・エイジ／Queens of the Stone Age",
@@ -16311,7 +16311,7 @@
       "key": "udo",
       "name": "UDO音楽事務所",
       "status": "ok",
-      "fetchedAt": "2026-12-03T21:00:01.006Z",
+      "fetchedAt": "2026-12-04T10:40:17.062Z",
       "count": 23,
       "message": "取得完了"
     },
@@ -16319,7 +16319,7 @@
       "key": "creativeman",
       "name": "Creativeman",
       "status": "ok",
-      "fetchedAt": "2026-12-03T21:00:02.090Z",
+      "fetchedAt": "2026-12-04T10:40:17.339Z",
       "count": 7,
       "message": "取得完了"
     },
@@ -16327,7 +16327,7 @@
       "key": "smash",
       "name": "SMASH",
       "status": "ok",
-      "fetchedAt": "2026-12-03T21:00:05.192Z",
+      "fetchedAt": "2026-12-04T10:40:17.398Z",
       "count": 23,
       "message": "取得完了"
     },
@@ -16335,7 +16335,7 @@
       "key": "livenation",
       "name": "Live Nation Japan / H.I.P.",
       "status": "error",
-      "fetchedAt": "2026-12-03T21:00:08.074Z",
+      "fetchedAt": "2026-12-04T10:40:17.462Z",
       "count": 0,
       "message": "robots.txtにより取得不可: /event/allevents"
     },
@@ -16343,7 +16343,7 @@
       "key": "kyodotokyo",
       "name": "キョードー東京",
       "status": "error",
-      "fetchedAt": "2026-12-03T21:00:08.254Z",
+      "fetchedAt": "2026-12-04T10:40:17.538Z",
       "count": 0,
       "message": "robots.txtにより取得不可: /"
     },
@@ -16351,7 +16351,7 @@
       "key": "billboard-live",
       "name": "Billboard Live",
       "status": "ok",
-      "fetchedAt": "2026-12-03T21:00:08.695Z",
+      "fetchedAt": "2026-12-04T10:40:18.029Z",
       "count": 0,
       "message": "取得完了"
     },
@@ -16359,7 +16359,7 @@
       "key": "udiscovermusic",
       "name": "uDiscoverMusic Japan",
       "status": "ok",
-      "fetchedAt": "2026-12-03T21:00:13.104Z",
+      "fetchedAt": "2026-12-04T10:40:18.273Z",
       "count": 313,
       "message": "取得完了"
     },
@@ -16367,7 +16367,7 @@
       "key": "club-quattro",
       "name": "CLUB QUATTRO",
       "status": "error",
-      "fetchedAt": "2026-12-03T21:00:13.863Z",
+      "fetchedAt": "2026-12-04T10:40:18.316Z",
       "count": 0,
       "message": "robots.txtにより取得不可: /shibuya/schedule/"
     },
@@ -16375,7 +16375,7 @@
       "key": "kpop-concert-nav",
       "name": "K-POPコンサートナビ",
       "status": "ok",
-      "fetchedAt": "2026-12-03T21:00:24.294Z",
+      "fetchedAt": "2026-12-04T10:40:28.837Z",
       "count": 399,
       "message": "取得完了"
     },
@@ -16383,7 +16383,7 @@
       "key": "kpop-music-now",
       "name": "K-POP MUSIC NOW LIVE",
       "status": "ok",
-      "fetchedAt": "2026-12-03T21:00:24.940Z",
+      "fetchedAt": "2026-12-04T10:40:28.988Z",
       "count": 30,
       "message": "取得完了"
     }
