@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T11:11:16.365Z",
+  "generatedAt": "2026-12-13T09:07:29.702Z",
   "concerts": [
     {
       "artistName": "Art Garfunkel",
@@ -15465,7 +15465,7 @@
       "key": "udo",
       "name": "UDO音楽事務所",
       "status": "ok",
-      "fetchedAt": "2026-12-12T11:10:32.831Z",
+      "fetchedAt": "2026-12-13T09:07:27.718Z",
       "count": 18,
       "message": "取得完了"
     },
@@ -15473,7 +15473,7 @@
       "key": "creativeman",
       "name": "Creativeman",
       "status": "ok",
-      "fetchedAt": "2026-12-12T11:10:37.249Z",
+      "fetchedAt": "2026-12-13T09:07:28.151Z",
       "count": 7,
       "message": "取得完了"
     },
@@ -15481,7 +15481,7 @@
       "key": "smash",
       "name": "SMASH",
       "status": "ok",
-      "fetchedAt": "2026-12-12T11:10:39.909Z",
+      "fetchedAt": "2026-12-13T09:07:28.212Z",
       "count": 21,
       "message": "取得完了"
     },
@@ -15489,7 +15489,7 @@
       "key": "livenation",
       "name": "Live Nation Japan / H.I.P.",
       "status": "error",
-      "fetchedAt": "2026-12-12T11:10:42.846Z",
+      "fetchedAt": "2026-12-13T09:07:28.287Z",
       "count": 0,
       "message": "robots.txtにより取得不可: /event/allevents"
     },
@@ -15497,7 +15497,7 @@
       "key": "kyodotokyo",
       "name": "キョードー東京",
       "status": "error",
-      "fetchedAt": "2026-12-12T11:10:43.026Z",
+      "fetchedAt": "2026-12-13T09:07:28.407Z",
       "count": 0,
       "message": "robots.txtにより取得不可: /"
     },
@@ -15505,7 +15505,7 @@
       "key": "billboard-live",
       "name": "Billboard Live",
       "status": "ok",
-      "fetchedAt": "2026-12-12T11:10:43.500Z",
+      "fetchedAt": "2026-12-13T09:07:28.936Z",
       "count": 0,
       "message": "取得完了"
     },
@@ -15513,7 +15513,7 @@
       "key": "udiscovermusic",
       "name": "uDiscoverMusic Japan",
       "status": "ok",
-      "fetchedAt": "2026-12-12T11:10:47.294Z",
+      "fetchedAt": "2026-12-13T09:07:29.277Z",
       "count": 273,
       "message": "取得完了"
     },
@@ -15521,7 +15521,7 @@
       "key": "club-quattro",
       "name": "CLUB QUATTRO",
       "status": "ok",
-      "fetchedAt": "2026-12-12T11:10:48.110Z",
+      "fetchedAt": "2026-12-13T09:07:29.328Z",
       "count": 0,
       "message": "取得完了"
     },
@@ -15529,7 +15529,7 @@
       "key": "kpop-concert-nav",
       "name": "K-POPコンサートナビ",
       "status": "ok",
-      "fetchedAt": "2026-12-12T11:11:08.897Z",
+      "fetchedAt": "2026-12-13T09:07:29.328Z",
       "count": 409,
       "message": "取得完了"
     },
@@ -15537,7 +15537,7 @@
       "key": "kpop-music-now",
       "name": "K-POP MUSIC NOW LIVE",
       "status": "ok",
-      "fetchedAt": "2026-12-12T11:11:14.842Z",
+      "fetchedAt": "2026-12-13T09:07:29.583Z",
       "count": 26,
       "message": "取得完了"
     }
